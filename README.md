@@ -506,7 +506,18 @@ OUTPUT_FILE
 ```
 The project uses Python's pathlib library to construct paths independently of the operating system.
 
-9. Future Improvements
+
+9. Historical Stock Price Visualization
+
+DuckDB: Store and query 25 years of historical daily stock prices.
+
+Pandas: Fetch and prepare stock price data using fetchdf().
+
+Plotly: Create interactive daily stock price charts with zooming, date filtering, and yearly navigation.
+
+HTML: Export charts as standalone interactive HTML files. 
+
+10. Future Improvements
 
 Possible extensions to this project include:
 
