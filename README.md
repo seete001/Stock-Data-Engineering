@@ -80,8 +80,12 @@ kiyan/
 │   ├── step_05.py
 │   └── step_06.py
 │
+├── diagrams/
+│   ├── stock_history.html
+│   └──diagram.py
+│
+│
 └── scripts/
-    ├── __init__.py
     ├── 01_extract.py
     ├── 02_extract.py
     ├── db_connection.py
