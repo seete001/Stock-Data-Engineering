@@ -509,6 +509,9 @@ The project uses Python's pathlib library to construct paths independently of th
 
 9. Historical Stock Price Visualization
 
+<img width="2508" height="748" alt="Screenshot 2026-12-03 at 21 28 23" src="https://github.com/user-attachments/assets/43ff33f4-785e-4e12-a5e4-e6f9d9d42365" />
+
+
 DuckDB: Store and query 25 years of historical daily stock prices.
 
 Pandas: Fetch and prepare stock price data using fetchdf().
