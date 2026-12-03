@@ -5,6 +5,9 @@ This project explores Python programming, data extraction, data cleaning, valida
 
 The primary objective is to take a large Excel dataset containing daily financial information for approximately 900 Iranian companies for around 6000 days which is something about 5 milion data, process it using Python, and make it available in two different formats:
 
+<img width="1184" height="836" alt="Screenshot 2026-12-03 at 17 28 00" src="https://github.com/user-attachments/assets/5c808d5e-3272-4793-8948-c00dfd64ed84" />
+
+
 - A processed Excel file containing daily stock returns.
 - A structured DuckDB database containing the original financial information.
 
@@ -133,6 +136,9 @@ Contains the DuckDB database and its visual schema.
 - market.png: Database schema illustrating the relationships between tables, primary keys, and foreign keys.
 
 ### The database consists of three tables:
+
+<img width="797" height="579" alt="market" src="https://github.com/user-attachments/assets/c811a916-c8a9-47ec-9256-937dbe4c41f3" />
+
 
 1. stocks
 
