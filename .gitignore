@@ -33,6 +33,6 @@ data/raw/Market_Data.xlsx
 data/processed/open_close_wide.xlsx
 
 
-
 # HTML
+diagrams/stock_history.html
 diagrams/*.html
