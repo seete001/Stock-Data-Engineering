@@ -141,8 +141,7 @@ Contains the DuckDB database and its visual schema.
 
 ### The database consists of three tables:
 
-<img width="797" height="579" alt="market" src="https://github.com/user-attachments/assets/c811a916-c8a9-47ec-9256-937dbe4c41f3" />
-
+<img width="808" height="566" alt="Screenshot 2026-12-04 at 11 52 04" src="https://github.com/user-attachments/assets/a08c8caf-7439-4baf-9971-da69a659c17e" />
 
 1. stocks
 
@@ -203,7 +202,7 @@ The ohlc and trading_stats tables reference the stocks table through foreign key
 
 See the complete database design below:
 
-! Database Schema
+<img width="797" height="579" alt="market" src="https://github.com/user-attachments/assets/c811a916-c8a9-47ec-9256-937dbe4c41f3" />
 
 * experiments/
 
