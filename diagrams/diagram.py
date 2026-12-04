@@ -6,12 +6,17 @@ import plotly.graph_objects as go
 def draw(isin):
     conn = db_get_connection()
 
+    symbol = conn.execute("""SELECT symbol  
+                             FROM stocks
+                             WHERE isin = ? """, [isin]).fetchone()
+    
+
+
     query = f"""
     SELECT isin, date, close
     FROM ohlc
     WHERE isin = ?
     ORDER BY date DESC
-    LIMIT 50
     """
 
     df = conn.execute(query, [isin]).fetchdf()
@@ -38,7 +43,7 @@ def draw(isin):
     )
 
     fig.update_layout(
-        title=f"{isin} - 25 Years of Historical Prices",
+        title=f"{symbol} - 25 Years of Historical Prices",
         xaxis_title="Date",
         yaxis_title="Stock Price",
         template="plotly_white",
