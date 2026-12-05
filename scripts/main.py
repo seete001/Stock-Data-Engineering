@@ -19,7 +19,7 @@ def main():
         save_to_db()
         print("Data saved to DB")
 
-        draw()
+        draw("IRO1VLMT0001")
         print("HTML saved...")
 
 
