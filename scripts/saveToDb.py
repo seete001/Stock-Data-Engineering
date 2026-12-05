@@ -9,7 +9,7 @@ import time
 BATCH_SIZE = 1000
 
 
-def main():
+def save_to_db():
 
     start_time = time.perf_counter()
 
@@ -180,4 +180,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    save_to_db()
