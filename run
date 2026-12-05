@@ -1,0 +1,26 @@
+#!/bin/bash
+echo
+echo "Starting the Stock Market Project..."
+
+set -e
+
+# create Environment
+echo "Creating the virtual environment..."
+python3 -m venv .venv
+echo "virtual environment created"
+
+# activate virtual env
+echo "Activating venv..."
+source .venv/bin/activate
+echo "venv activated"
+
+# install dependenciess
+echo "installing dependencies..."
+pip install -r requirements.txt
+
+echo
+echo "running the main script..."
+# Run the script
+python -m scripts.main
+echo "Finished"
+echo
